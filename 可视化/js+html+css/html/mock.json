@@ -1,0 +1,3127 @@
+[
+    {
+      "district": "重庆市",
+      "favoriteType": "电子",
+      "preferenceCount": 32
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "说唱",
+      "preferenceCount": 52
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "NS",
+      "preferenceCount": 26
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "00后",
+      "preferenceCount": 35
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "流行",
+      "preferenceCount": 29
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "韩语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "欧美",
+      "preferenceCount": 43
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "韩语",
+      "preferenceCount": 26
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 35
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 32
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "NS",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 35
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "经典",
+      "preferenceCount": 47
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "电子",
+      "preferenceCount": 23
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "电子",
+      "preferenceCount": 33
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "00后",
+      "preferenceCount": 35
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "华语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "NS",
+      "preferenceCount": 47
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "华语",
+      "preferenceCount": 38
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "经典",
+      "preferenceCount": 40
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "电子",
+      "preferenceCount": 47
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "电子",
+      "preferenceCount": 34
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 30
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "经典",
+      "preferenceCount": 39
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "00后",
+      "preferenceCount": 38
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "NS",
+      "preferenceCount": 42
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "华语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "韩语",
+      "preferenceCount": 32
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "NS",
+      "preferenceCount": 46
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "经典",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 45
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "NS",
+      "preferenceCount": 47
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "民谣",
+      "preferenceCount": 46
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 51
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "电子",
+      "preferenceCount": 33
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "乡村",
+      "preferenceCount": 40
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "流行",
+      "preferenceCount": 39
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "欧美",
+      "preferenceCount": 49
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 37
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "电子",
+      "preferenceCount": 33
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "电子",
+      "preferenceCount": 39
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "说唱",
+      "preferenceCount": 35
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "欧美",
+      "preferenceCount": 28
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "欧美",
+      "preferenceCount": 38
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "华语",
+      "preferenceCount": 32
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "流行",
+      "preferenceCount": 43
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "欧美",
+      "preferenceCount": 39
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "电子",
+      "preferenceCount": 39
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "欧美",
+      "preferenceCount": 44
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 41
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "经典",
+      "preferenceCount": 28
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "民谣",
+      "preferenceCount": 45
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "流行",
+      "preferenceCount": 30
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "NS",
+      "preferenceCount": 42
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "电子",
+      "preferenceCount": 38
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "00后",
+      "preferenceCount": 38
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "经典",
+      "preferenceCount": 39
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "电子",
+      "preferenceCount": 34
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "华语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "韩语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "民谣",
+      "preferenceCount": 40
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "流行",
+      "preferenceCount": 44
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "00后",
+      "preferenceCount": 32
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 37
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 26
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "NS",
+      "preferenceCount": 33
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 39
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "电子",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "电子",
+      "preferenceCount": 32
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "说唱",
+      "preferenceCount": 44
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "说唱",
+      "preferenceCount": 45
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "00后",
+      "preferenceCount": 44
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "欧美",
+      "preferenceCount": 51
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "NS",
+      "preferenceCount": 41
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "电子",
+      "preferenceCount": 38
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "说唱",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "电子",
+      "preferenceCount": 49
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "流行",
+      "preferenceCount": 28
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "韩语",
+      "preferenceCount": 47
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "乡村",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "流行",
+      "preferenceCount": 42
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 30
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "乡村",
+      "preferenceCount": 25
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "NS",
+      "preferenceCount": 39
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 45
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "华语",
+      "preferenceCount": 38
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 31
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "华语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "流行",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "说唱",
+      "preferenceCount": 38
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "乡村",
+      "preferenceCount": 45
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "韩语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "民谣",
+      "preferenceCount": 28
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "说唱",
+      "preferenceCount": 45
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "电子",
+      "preferenceCount": 44
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "NS",
+      "preferenceCount": 33
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 36
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "韩语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "电子",
+      "preferenceCount": 34
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "说唱",
+      "preferenceCount": 28
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "电子",
+      "preferenceCount": 37
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "乡村",
+      "preferenceCount": 39
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "乡村",
+      "preferenceCount": 42
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "民谣",
+      "preferenceCount": 29
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "流行",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "00后",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 27
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "乡村",
+      "preferenceCount": 42
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "欧美",
+      "preferenceCount": 44
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "民谣",
+      "preferenceCount": 34
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "NS",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "说唱",
+      "preferenceCount": 28
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 46
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "韩语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "00后",
+      "preferenceCount": 25
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "流行",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "民谣",
+      "preferenceCount": 45
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "欧美",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "乡村",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "NS",
+      "preferenceCount": 42
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "华语",
+      "preferenceCount": 49
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "欧美",
+      "preferenceCount": 58
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "民谣",
+      "preferenceCount": 25
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "说唱",
+      "preferenceCount": 27
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "电子",
+      "preferenceCount": 33
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "欧美",
+      "preferenceCount": 35
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "乡村",
+      "preferenceCount": 38
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "00后",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "说唱",
+      "preferenceCount": 25
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "NS",
+      "preferenceCount": 40
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 45
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "00后",
+      "preferenceCount": 42
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "欧美",
+      "preferenceCount": 45
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 35
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "00后",
+      "preferenceCount": 33
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "民谣",
+      "preferenceCount": 44
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "00后",
+      "preferenceCount": 44
+    },
+    {
+      "district": "NS",
+      "favoriteType": "经典",
+      "preferenceCount": 130
+    },
+    {
+      "district": "NS",
+      "favoriteType": "乡村",
+      "preferenceCount": 107
+    },
+    {
+      "district": "NS",
+      "favoriteType": "电子",
+      "preferenceCount": 103
+    },
+    {
+      "district": "NS",
+      "favoriteType": "流行",
+      "preferenceCount": 126
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "华语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 42
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "民谣",
+      "preferenceCount": 35
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "经典",
+      "preferenceCount": 32
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "乡村",
+      "preferenceCount": 24
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "NS",
+      "preferenceCount": 37
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "民谣",
+      "preferenceCount": 42
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 44
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "00后",
+      "preferenceCount": 41
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "欧美",
+      "preferenceCount": 37
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "说唱",
+      "preferenceCount": 32
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "韩语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "摇滚",
+      "preferenceCount": 38
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "流行",
+      "preferenceCount": 45
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "欧美",
+      "preferenceCount": 47
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 37
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "民谣",
+      "preferenceCount": 41
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "说唱",
+      "preferenceCount": 42
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "乡村",
+      "preferenceCount": 23
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "欧美",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "经典",
+      "preferenceCount": 30
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "韩语",
+      "preferenceCount": 53
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 38
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "电子",
+      "preferenceCount": 30
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "00后",
+      "preferenceCount": 37
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "华语",
+      "preferenceCount": 43
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "经典",
+      "preferenceCount": 36
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "00后",
+      "preferenceCount": 34
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "流行",
+      "preferenceCount": 35
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "NS",
+      "preferenceCount": 43
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "00后",
+      "preferenceCount": 45
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "乡村",
+      "preferenceCount": 44
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "民谣",
+      "preferenceCount": 38
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "流行",
+      "preferenceCount": 48
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "华语",
+      "preferenceCount": 31
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "说唱",
+      "preferenceCount": 32
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "经典",
+      "preferenceCount": 34
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 33
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "乡村",
+      "preferenceCount": 38
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "NS",
+      "preferenceCount": 47
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 34
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "乡村",
+      "preferenceCount": 38
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "说唱",
+      "preferenceCount": 34
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "00后",
+      "preferenceCount": 42
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "流行",
+      "preferenceCount": 50
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "华语",
+      "preferenceCount": 46
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "经典",
+      "preferenceCount": 47
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "民谣",
+      "preferenceCount": 42
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "欧美",
+      "preferenceCount": 39
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "华语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "流行",
+      "preferenceCount": 24
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 36
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 32
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "流行",
+      "preferenceCount": 42
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "00后",
+      "preferenceCount": 41
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 33
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "00后",
+      "preferenceCount": 37
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "民谣",
+      "preferenceCount": 38
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "说唱",
+      "preferenceCount": 41
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "NS",
+      "preferenceCount": 40
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "韩语",
+      "preferenceCount": 38
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "乡村",
+      "preferenceCount": 34
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 33
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "民谣",
+      "preferenceCount": 42
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "华语",
+      "preferenceCount": 39
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "NS",
+      "preferenceCount": 31
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 46
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "电子",
+      "preferenceCount": 37
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "乡村",
+      "preferenceCount": 44
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "说唱",
+      "preferenceCount": 28
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "流行",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "民谣",
+      "preferenceCount": 39
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "电子",
+      "preferenceCount": 41
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "民谣",
+      "preferenceCount": 37
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "流行",
+      "preferenceCount": 30
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 24
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "00后",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 44
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "经典",
+      "preferenceCount": 35
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "流行",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 36
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 32
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "乡村",
+      "preferenceCount": 31
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "民谣",
+      "preferenceCount": 36
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "民谣",
+      "preferenceCount": 37
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "00后",
+      "preferenceCount": 32
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "流行",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "00后",
+      "preferenceCount": 42
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "乡村",
+      "preferenceCount": 43
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "00后",
+      "preferenceCount": 46
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 33
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "华语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "经典",
+      "preferenceCount": 41
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "00后",
+      "preferenceCount": 33
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "说唱",
+      "preferenceCount": 29
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "华语",
+      "preferenceCount": 39
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 43
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "韩语",
+      "preferenceCount": 52
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "经典",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "华语",
+      "preferenceCount": 41
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "电子",
+      "preferenceCount": 41
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "经典",
+      "preferenceCount": 35
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "华语",
+      "preferenceCount": 38
+    },
+    {
+      "district": "广东省中山市",
+      "favoriteType": "流行",
+      "preferenceCount": 42
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "说唱",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "华语",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "00后",
+      "preferenceCount": 44
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "电子",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "流行",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "00后",
+      "preferenceCount": 34
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "电子",
+      "preferenceCount": 34
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 34
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "民谣",
+      "preferenceCount": 41
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "NS",
+      "preferenceCount": 39
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 46
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "华语",
+      "preferenceCount": 41
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "经典",
+      "preferenceCount": 43
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "电子",
+      "preferenceCount": 46
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 29
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 41
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "电子",
+      "preferenceCount": 37
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "乡村",
+      "preferenceCount": 37
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "韩语",
+      "preferenceCount": 38
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "经典",
+      "preferenceCount": 35
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "乡村",
+      "preferenceCount": 36
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "00后",
+      "preferenceCount": 30
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 38
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "韩语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "NS",
+      "favoriteType": "NS",
+      "preferenceCount": 124
+    },
+    {
+      "district": "NS",
+      "favoriteType": "华语",
+      "preferenceCount": 117
+    },
+    {
+      "district": "NS",
+      "favoriteType": "韩语",
+      "preferenceCount": 101
+    },
+    {
+      "district": "NS",
+      "favoriteType": "欧美",
+      "preferenceCount": 121
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "经典",
+      "preferenceCount": 37
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "电子",
+      "preferenceCount": 44
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "说唱",
+      "preferenceCount": 37
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "流行",
+      "preferenceCount": 38
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 41
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 44
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "乡村",
+      "preferenceCount": 29
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "民谣",
+      "preferenceCount": 38
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "流行",
+      "preferenceCount": 35
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "乡村",
+      "preferenceCount": 25
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "韩语",
+      "preferenceCount": 43
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "NS",
+      "preferenceCount": 46
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "说唱",
+      "preferenceCount": 46
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "电子",
+      "preferenceCount": 48
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 43
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "经典",
+      "preferenceCount": 39
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "民谣",
+      "preferenceCount": 40
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "流行",
+      "preferenceCount": 39
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "00后",
+      "preferenceCount": 39
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "说唱",
+      "preferenceCount": 53
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "00后",
+      "preferenceCount": 44
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "电子",
+      "preferenceCount": 27
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 30
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "民谣",
+      "preferenceCount": 33
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 39
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 37
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "经典",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "NS",
+      "preferenceCount": 38
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "说唱",
+      "preferenceCount": 37
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "韩语",
+      "preferenceCount": 47
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "华语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 36
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "韩语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "说唱",
+      "preferenceCount": 32
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "经典",
+      "preferenceCount": 39
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "乡村",
+      "preferenceCount": 31
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "电子",
+      "preferenceCount": 29
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "华语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "经典",
+      "preferenceCount": 46
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 34
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 42
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 44
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "NS",
+      "preferenceCount": 34
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "00后",
+      "preferenceCount": 40
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "乡村",
+      "preferenceCount": 39
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "韩语",
+      "preferenceCount": 41
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "说唱",
+      "preferenceCount": 36
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "00后",
+      "preferenceCount": 31
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "经典",
+      "preferenceCount": 37
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "民谣",
+      "preferenceCount": 49
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "华语",
+      "preferenceCount": 49
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 32
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "乡村",
+      "preferenceCount": 36
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "00后",
+      "preferenceCount": 36
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "NS",
+      "preferenceCount": 42
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "韩语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "乡村",
+      "preferenceCount": 43
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "经典",
+      "preferenceCount": 37
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 39
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 40
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "华语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "经典",
+      "preferenceCount": 41
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "民谣",
+      "preferenceCount": 44
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "NS",
+      "preferenceCount": 38
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "华语",
+      "preferenceCount": 26
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "经典",
+      "preferenceCount": 42
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "乡村",
+      "preferenceCount": 36
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "经典",
+      "preferenceCount": 41
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "华语",
+      "preferenceCount": 28
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "经典",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "NS",
+      "preferenceCount": 39
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "民谣",
+      "preferenceCount": 37
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "00后",
+      "preferenceCount": 33
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "韩语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 30
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "00后",
+      "preferenceCount": 47
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "华语",
+      "preferenceCount": 25
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "NS",
+      "preferenceCount": 41
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 23
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "说唱",
+      "preferenceCount": 36
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "经典",
+      "preferenceCount": 36
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 34
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "说唱",
+      "preferenceCount": 36
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "00后",
+      "preferenceCount": 34
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "韩语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "NS",
+      "preferenceCount": 35
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "NS",
+      "preferenceCount": 32
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "经典",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "00后",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "流行",
+      "preferenceCount": 30
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "说唱",
+      "preferenceCount": 40
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "欧美",
+      "preferenceCount": 26
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "经典",
+      "preferenceCount": 33
+    },
+    {
+      "district": "河北省唐山市",
+      "favoriteType": "NS",
+      "preferenceCount": 1
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 51
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "华语",
+      "preferenceCount": 54
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "经典",
+      "preferenceCount": 43
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "说唱",
+      "preferenceCount": 38
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "华语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "欧美",
+      "preferenceCount": 32
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "欧美",
+      "preferenceCount": 39
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "经典",
+      "preferenceCount": 37
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "电子",
+      "preferenceCount": 42
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "欧美",
+      "preferenceCount": 37
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 46
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "说唱",
+      "preferenceCount": 41
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "电子",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "NS",
+      "preferenceCount": 30
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "民谣",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "乡村",
+      "preferenceCount": 35
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "流行",
+      "preferenceCount": 38
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "经典",
+      "preferenceCount": 45
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 50
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "经典",
+      "preferenceCount": 38
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 43
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "经典",
+      "preferenceCount": 50
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "乡村",
+      "preferenceCount": 42
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "韩语",
+      "preferenceCount": 43
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "华语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "流行",
+      "preferenceCount": 40
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "经典",
+      "preferenceCount": 39
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 50
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 40
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "民谣",
+      "preferenceCount": 41
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 46
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 38
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 27
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 31
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "经典",
+      "preferenceCount": 44
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "电子",
+      "preferenceCount": 34
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "华语",
+      "preferenceCount": 33
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "电子",
+      "preferenceCount": 47
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "NS",
+      "preferenceCount": 36
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "华语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "乡村",
+      "preferenceCount": 28
+    },
+    {
+      "district": "NS",
+      "favoriteType": "说唱",
+      "preferenceCount": 140
+    },
+    {
+      "district": "NS",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 113
+    },
+    {
+      "district": "NS",
+      "favoriteType": "00后",
+      "preferenceCount": 123
+    },
+    {
+      "district": "重庆市",
+      "favoriteType": "乡村",
+      "preferenceCount": 35
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 41
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省宁波市",
+      "favoriteType": "00后",
+      "preferenceCount": 41
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 36
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "华语",
+      "preferenceCount": 40
+    },
+    {
+      "district": "浙江省杭州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 42
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "经典",
+      "preferenceCount": 36
+    },
+    {
+      "district": "云南省昆明市",
+      "favoriteType": "NS",
+      "preferenceCount": 37
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "00后",
+      "preferenceCount": 30
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "说唱",
+      "preferenceCount": 34
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "民谣",
+      "preferenceCount": 40
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "云南省大理白族自治州",
+      "favoriteType": "乡村",
+      "preferenceCount": 34
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "民谣",
+      "preferenceCount": 47
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "华语",
+      "preferenceCount": 34
+    },
+    {
+      "district": "新疆维吾尔自治区乌鲁木齐市",
+      "favoriteType": "流行",
+      "preferenceCount": 34
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "乡村",
+      "preferenceCount": 45
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "00后",
+      "preferenceCount": 40
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "流行",
+      "preferenceCount": 39
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "欧美",
+      "preferenceCount": 38
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 46
+    },
+    {
+      "district": "西藏自治区拉萨市",
+      "favoriteType": "韩语",
+      "preferenceCount": 48
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "电子",
+      "preferenceCount": 48
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "说唱",
+      "preferenceCount": 44
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "天津市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 38
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "乡村",
+      "preferenceCount": 32
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "华语",
+      "preferenceCount": 28
+    },
+    {
+      "district": "四川省绵阳市",
+      "favoriteType": "流行",
+      "preferenceCount": 28
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "00后",
+      "preferenceCount": 38
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "华语",
+      "preferenceCount": 31
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 36
+    },
+    {
+      "district": "四川省泸州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 31
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "说唱",
+      "preferenceCount": 53
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "韩语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 40
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "经典",
+      "preferenceCount": 40
+    },
+    {
+      "district": "四川省成都市",
+      "favoriteType": "乡村",
+      "preferenceCount": 32
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "00后",
+      "preferenceCount": 51
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "民谣",
+      "preferenceCount": 37
+    },
+    {
+      "district": "上海市",
+      "favoriteType": "NS",
+      "preferenceCount": 43
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 38
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "欧美",
+      "preferenceCount": 28
+    },
+    {
+      "district": "陕西省西安市",
+      "favoriteType": "民谣",
+      "preferenceCount": 29
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "流行",
+      "preferenceCount": 32
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "韩语",
+      "preferenceCount": 44
+    },
+    {
+      "district": "山西省太原市",
+      "favoriteType": "民谣",
+      "preferenceCount": 43
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 37
+    },
+    {
+      "district": "山东省青岛市",
+      "favoriteType": "电子",
+      "preferenceCount": 36
+    },
+    {
+      "district": "山东省济南市",
+      "favoriteType": "韩语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "NS",
+      "preferenceCount": 41
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "电子",
+      "preferenceCount": 38
+    },
+    {
+      "district": "青海省西宁市",
+      "favoriteType": "韩语",
+      "preferenceCount": 34
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 41
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "电子",
+      "preferenceCount": 39
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "说唱",
+      "preferenceCount": 40
+    },
+    {
+      "district": "宁夏回族自治区银川市",
+      "favoriteType": "韩语",
+      "preferenceCount": 47
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 42
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "民谣",
+      "preferenceCount": 48
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "欧美",
+      "preferenceCount": 31
+    },
+    {
+      "district": "内蒙古自治区呼和浩特市",
+      "favoriteType": "说唱",
+      "preferenceCount": 38
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "NS",
+      "preferenceCount": 41
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "乡村",
+      "preferenceCount": 28
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "经典",
+      "preferenceCount": 35
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "说唱",
+      "preferenceCount": 44
+    },
+    {
+      "district": "辽宁省沈阳市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 28
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "华语",
+      "preferenceCount": 24
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "电子",
+      "preferenceCount": 49
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江西省南昌市",
+      "favoriteType": "乡村",
+      "preferenceCount": 32
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 33
+    },
+    {
+      "district": "江苏省苏州市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "00后",
+      "preferenceCount": 44
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 37
+    },
+    {
+      "district": "江苏省南京市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 36
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "经典",
+      "preferenceCount": 51
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 26
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "流行",
+      "preferenceCount": 42
+    },
+    {
+      "district": "吉林省长春市",
+      "favoriteType": "韩语",
+      "preferenceCount": 42
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 34
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "韩语",
+      "preferenceCount": 26
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "乡村",
+      "preferenceCount": 45
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "00后",
+      "preferenceCount": 43
+    },
+    {
+      "district": "湖南省株洲市",
+      "favoriteType": "民谣",
+      "preferenceCount": 39
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "说唱",
+      "preferenceCount": 32
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 32
+    },
+    {
+      "district": "湖南省长沙市",
+      "favoriteType": "欧美",
+      "preferenceCount": 37
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "欧美",
+      "preferenceCount": 45
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "流行",
+      "preferenceCount": 31
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "经典",
+      "preferenceCount": 38
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "电子",
+      "preferenceCount": 42
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 30
+    },
+    {
+      "district": "湖北省宜昌市",
+      "favoriteType": "民谣",
+      "preferenceCount": 39
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "电子",
+      "preferenceCount": 52
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 42
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "00后",
+      "preferenceCount": 45
+    },
+    {
+      "district": "湖北省武汉市",
+      "favoriteType": "乡村",
+      "preferenceCount": 38
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "经典",
+      "preferenceCount": 38
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "欧美",
+      "preferenceCount": 32
+    },
+    {
+      "district": "黑龙江省哈尔滨市",
+      "favoriteType": "华语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "韩语",
+      "preferenceCount": 36
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "电子",
+      "preferenceCount": 25
+    },
+    {
+      "district": "河南省郑州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 32
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "韩语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "河南省洛阳市",
+      "favoriteType": "电子",
+      "preferenceCount": 37
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "韩语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "华语",
+      "preferenceCount": 48
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "NS",
+      "preferenceCount": 39
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 47
+    },
+    {
+      "district": "河南省开封市",
+      "favoriteType": "电子",
+      "preferenceCount": 31
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "欧美",
+      "preferenceCount": 46
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "NS",
+      "preferenceCount": 34
+    },
+    {
+      "district": "河北省石家庄市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 36
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "经典",
+      "preferenceCount": 38
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "民谣",
+      "preferenceCount": 34
+    },
+    {
+      "district": "海南省海口市",
+      "favoriteType": "乡村",
+      "preferenceCount": 42
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "韩语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "NS",
+      "preferenceCount": 30
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 30
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "民谣",
+      "preferenceCount": 48
+    },
+    {
+      "district": "贵州省遵义市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 39
+    },
+    {
+      "district": "贵州省贵阳市",
+      "favoriteType": "00后",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广西壮族自治区南宁市",
+      "favoriteType": "欧美",
+      "preferenceCount": 32
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "韩语",
+      "preferenceCount": 45
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 47
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "NS",
+      "preferenceCount": 34
+    },
+    {
+      "district": "广东省深圳市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 42
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "民谣",
+      "preferenceCount": 30
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 39
+    },
+    {
+      "district": "广东省广州市",
+      "favoriteType": "乡村",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "华语",
+      "preferenceCount": 37
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "00后",
+      "preferenceCount": 35
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 30
+    },
+    {
+      "district": "广东省佛山市",
+      "favoriteType": "电子",
+      "preferenceCount": 38
+    },
+    {
+      "district": "广东省东莞市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 36
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "说唱",
+      "preferenceCount": 39
+    },
+    {
+      "district": "甘肃省兰州市",
+      "favoriteType": "流行",
+      "preferenceCount": 36
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "说唱",
+      "preferenceCount": 37
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 40
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "流行",
+      "preferenceCount": 28
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "华语",
+      "preferenceCount": 34
+    },
+    {
+      "district": "福建省厦门市",
+      "favoriteType": "00后",
+      "preferenceCount": 27
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "欧美",
+      "preferenceCount": 41
+    },
+    {
+      "district": "福建省福州市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 31
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "韩语",
+      "preferenceCount": 50
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "说唱",
+      "preferenceCount": 35
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "民谣",
+      "preferenceCount": 36
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "经典",
+      "preferenceCount": 41
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 43
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "欧美",
+      "preferenceCount": 34
+    },
+    {
+      "district": "北京市",
+      "favoriteType": "华语",
+      "preferenceCount": 35
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "NS",
+      "preferenceCount": 43
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "轻音乐",
+      "preferenceCount": 38
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "流行",
+      "preferenceCount": 37
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "经典",
+      "preferenceCount": 35
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "说唱",
+      "preferenceCount": 36
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "摇滚",
+      "preferenceCount": 36
+    },
+    {
+      "district": "安徽省合肥市",
+      "favoriteType": "电子",
+      "preferenceCount": 38
+    },
+    {
+      "district": "NS",
+      "favoriteType": "摇滚",
+      "preferenceCount": 138
+    },
+    {
+      "district": "NS",
+      "favoriteType": "民谣",
+      "preferenceCount": 117
+    }
+  ]
